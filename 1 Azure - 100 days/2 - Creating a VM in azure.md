@@ -32,7 +32,7 @@ Now since the challenge asks me to test SSH into the VM I'll list the VM so I ca
 >[!command to check the VM and its IP] 
 >`az vm list -d -o table`
 
-![[Pasted image 20261213192612.png]]
+![](<../99 Print screens/Pasted image 20261213192612.png>)
 
 --
 
