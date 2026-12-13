@@ -29,8 +29,12 @@ ____
 
 Now since the challenge asks me to test SSH into the VM I'll list the VM so I can know the IP and then ssh with user@ip since I have the private key in my machine.
 
->[!command to check the VM and its IP] 
->`az vm list -d -o table`
+> [!NOTE]
+> Command to check the VM and its IP:
+>
+> ```bash
+> az vm list -d -o table
+> ```
 
 ![](<../99 Print screens/Pasted image 20261213192612.png>)
 
