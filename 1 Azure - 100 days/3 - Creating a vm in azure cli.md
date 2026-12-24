@@ -10,7 +10,7 @@ Here's a template for creating a VM instead:
 ```bash
 az vm create \
   -g xxxxxxxxxxxxxxxxxx \
-  -name datacenter-vm \
+  --name datacenter-vm \
   --image Ubuntu2204 \
   --size Standard_B2ls_v2 \
   --admin-username azureuser \

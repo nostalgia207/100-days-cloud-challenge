@@ -13,16 +13,20 @@ Just a simple VM in cli with a couple parameters:
 
 ```bash
 az vm create \
-  --resource-group "name" \   # Resource group ID
-  --name "name" \             # VM Name
-  --location southcentralus \ # example of region
-  --image Ubuntu2404 \        # OS Image
-  --size Standard_B2ts_v2 \   # VM Size
-  --os-disk-size-gb 30 \      # OS Disk size
-  --nsg-rule SSH \            # NSH Rule that allows SSH
-  --admin-username "user" \   # Just the user that has permissions
-  --generate-ssh-keys         # Command to generate the key pair
+  --resource-group "name" \
+  --name "name" \
+  --location southcentralus \
+  --image Ubuntu2404 \
+  --size Standard_B2ts_v2 \
+  --os-disk-size-gb 30 \
+  --nsg-rule SSH \
+  --admin-username "user" \
+  --generate-ssh-keys
 ```
+
+- `--nsg-rule SSH` adds an NSG rule that allows SSH
+- `--admin-username` is the user with admin rights on the VM
+- `--generate-ssh-keys` creates the key pair if there isn't one yet
 
 ____
 ## Testing SSH
